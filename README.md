@@ -13,6 +13,11 @@ firstload https://ok.ru/sp1ritfyre
 # no redirect: saved the first response
 ```
 
+## Contributions
+
+Pull requests are welcome. Direct pushes to `main` are disabled; fork the repository or
+open a pull request from a branch.
+
 ## Install
 
 ```sh

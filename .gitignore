@@ -1,0 +1,4 @@
+dist/
+/firstload
+*.html
+!testdata/*.html
